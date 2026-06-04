@@ -15,7 +15,7 @@ pypinyin
 pyopenjtalk>=0.3.4
 g2p_en
 torchaudio
-modelscope==1.10.0
+modelscope==1.27.0
 sentencepiece
 transformers
 chardet
